@@ -115,9 +115,6 @@ if page == "1. Company Brief":
         st.metric("Latest selected year", str(filtered_df.index[-1]))
         st.metric("Revenue from operations", fmt_cr(latest["Revenue from Operations"]))
         st.metric("Net profit", fmt_cr(latest["Net Profit"]))
-    st.subheader("What this dashboard covers")
-    st.write("Revenue and earnings trends • profitability • balance-sheet structure • cash flow • selected red-flag indicators • scenario-based forecast.")
-    st.warning("Before final submission, cross-check at least two years against BEL annual reports and retain page references in the source register.")
 
 elif page == "2. Summary Cockpit":
     st.subheader("Summary Cockpit")
