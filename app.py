@@ -15,15 +15,57 @@ MUTED = "#9AAAC0"
 
 st.markdown("""
 <style>
-.stApp {background: #0B1220; color: #EAF0F8;}
-[data-testid="stSidebar"] {background: #101B2B;}
-.block-container {padding-top: 1.5rem; padding-bottom: 2rem;}
-h1,h2,h3 {color:#F3F7FC;}
-div[data-testid="stMetric"] {background:#111C2E;border:1px solid #26364D;padding:16px;border-radius:12px;}
-div[data-testid="stMetricLabel"] {color:#AAB8CA;}
-div[data-testid="stMetricValue"] {color:#FFFFFF;}
-.stTabs [data-baseweb="tab"] {color:#DCE6F2;}
-small, .stCaption {color:#9AAAC0;}
+/* Overall dark dashboard theme with high-contrast text */
+.stApp {background:#0B1220 !important; color:#EAF0F8 !important;}
+.block-container {padding-top:1.5rem; padding-bottom:2rem;}
+
+/* Sidebar: force readable text on the dark background */
+[data-testid="stSidebar"] {background:#101B2B !important;}
+[data-testid="stSidebar"] [data-testid="stMarkdown"],
+[data-testid="stSidebar"] [data-testid="stMarkdown"] *,
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"],
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] *,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] label *,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color:#EAF0F8 !important;
+}
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"],
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"] * {
+    color:#B9C8DA !important;
+}
+
+/* Main headings and body copy */
+h1,h2,h3 {color:#F3F7FC !important;}
+p, li {color:#EAF0F8;}
+
+/* Metric cards and labels */
+div[data-testid="stMetric"] {
+    background:#111C2E !important;
+    border:1px solid #26364D;
+    padding:16px;
+    border-radius:12px;
+}
+div[data-testid="stMetricLabel"],
+div[data-testid="stMetricLabel"] *,
+div[data-testid="stMetric"] label {
+    color:#C4D1E0 !important;
+}
+div[data-testid="stMetricValue"],
+div[data-testid="stMetricValue"] * {
+    color:#FFFFFF !important;
+}
+
+/* Captions, tabs, alerts and controls */
+.stCaption, [data-testid="stCaptionContainer"], small {color:#AFC0D4 !important;}
+.stTabs [data-baseweb="tab"] {color:#DCE6F2 !important;}
+[data-testid="stAlert"] {border-radius:10px;}
+[data-testid="stAlert"] p, [data-testid="stAlert"] span {color:#17304F !important;}
+.stSelectbox label, .stMultiSelect label, .stSlider label {color:#DCE6F2 !important;}
 </style>
 """, unsafe_allow_html=True)
 
